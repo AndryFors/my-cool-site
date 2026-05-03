@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для Ани</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Manrope:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="egg-triggers" aria-hidden="true">
+    <button type="button" class="egg-dot egg-a" data-egg="0" aria-label="Искра"></button>
+    <button type="button" class="egg-dot egg-n" data-egg="1" aria-label="Искра"></button>
+    <button type="button" class="egg-dot egg-ya" data-egg="2" aria-label="Искра"></button>
+  </div>
+
+  <div id="egg-toast" class="egg-toast" role="status" aria-live="polite" hidden></div>
+
+  <main class="app">
+    <section class="screen screen--1 active" data-screen="1">
+      <div class="screen__bg">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486cdd7?w=1920&q=80" alt="" class="screen__img" />
+        <div class="screen__veil"></div>
+      </div>
+      <div class="screen__content">
+        <h1 class="title title--hero" id="hero-title"></h1>
+        <button type="button" class="btn-next btn-next--hero" data-next="2" disabled>Далее</button>
+      </div>
+    </section>
+
+    <section class="screen screen--2" data-screen="2">
+      <div class="screen__bg">
+        <img src="https://images.unsplash.com/photo-1518895949257-7621c3c086d8?w=1920&q=80" alt="" class="screen__img" />
+        <div class="screen__veil screen__veil--rose"></div>
+      </div>
+      <div class="screen__content">
+        <p class="lead lead--chars" id="lead-line1"></p>
+        <p class="lead lead--chars lead--second" id="lead-line2"></p>
+        <button type="button" class="btn-next btn-next--lead" data-next="3" disabled>Далее</button>
+      </div>
+    </section>
+
+    <section class="screen screen--3" data-screen="3">
+      <div class="screen__bg screen__bg--soft"></div>
+      <div id="petal-shower" class="petal-shower" aria-hidden="true"></div>
+      <div class="bouquet-wrap" id="bouquet-wrap">
+        <div id="bouquet-root" class="bouquet-root" aria-hidden="true"></div>
+      </div>
+      <div class="screen__content screen__content--bouquet">
+        <p class="caption caption--chars lead--chars reveal reveal--after-bouquet" id="caption-bouquet"></p>
+        <button type="button" class="btn-next reveal-delay reveal--after-bouquet" data-next="4">Далее</button>
+      </div>
+    </section>
+
+    <section class="screen screen--4" data-screen="4">
+      <div class="credits-bg">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff0c31?w=1920&q=80" alt="" class="credits-bg__img" />
+        <div class="credits-bg__veil"></div>
+      </div>
+      <div class="credits-scroll">
+        <div id="credits-track" class="credits-track credits-track--once">
+          <div class="credits-inner">
+            <p class="credits-line credits-line--accent">Автора ты сама прекрасно знаешь.</p>
+            <p class="credits-line">Делалась эта работа вместо моего сна.</p>
+            <p class="credits-line credits-line--for">Для: моей подруги Ани</p>
+            <p class="credits-line">И я желаю тебе удачи.</p>
+            <p class="credits-line credits-line--quiz">А кстати — оцени сайт от 1 до 10 💐</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="compliments.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
